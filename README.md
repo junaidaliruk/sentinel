@@ -3,7 +3,7 @@
 A free, friendly phishing investigator. Paste a suspicious email or link and Sentinel explains the red flags in plain English, then tells you what to do next.
 
 - Live site: https://sentinel-phishing.vercel.app/
-- Repository: https://github.com/junaidaliruk/sentinel-lovable
+- Repository: https://github.com/junaidaliruk/sentinel
 
 ## What it does
 
