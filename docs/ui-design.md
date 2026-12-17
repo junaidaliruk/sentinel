@@ -8,17 +8,17 @@ Use this guide when changing a screen, component, interaction, or user-facing co
 
 - Inspect the current screen, a related screen, and the shared styles and components. Reuse established tokens, controls, icons, assets, and interaction patterns. If there is no system, define a small shared set of type, color, and spacing roles.
 - For a polish pass, capture the starting view if possible and name a visible problem. “The timestamp is louder than the error” gives you a change to test. “Make it premium” does not.
-- Complete this sentence: **“A ___ needs to ___ by noticing ___.”** Identify what must be visible together, what can wait, and how the person knows they're done.
+- Complete this sentence: **“A ___ needs to ___ by noticing \___.”** Identify what must be visible together, what can wait, and how the person knows they're done.
 - Look at the actual content and data shape. Design with a typical item, the messiest plausible item, and no items. Don't shorten names or invent content to rescue a layout.
 - For a new screen, consider two structures that would still differ without CSS. Choose the one that makes the important comparison, action, or story easiest to follow. Two palettes on the same grid count as one idea.
 
 **Example: one type foundry, three different screens.**
 
-| Visitor's question | What gets the space |
-| --- | --- |
-| What makes this typeface special? | A large specimen using words that reveal its distinctive letterforms. |
-| Will it work for my text? | An editable preview with size, weight, and language controls beside it. Changing weight preserves the text. |
-| Which license do I need? | Aligned usage rights, limits, and prices. Put the purchase action next to the choice. |
+| Visitor's question                | What gets the space                                                                                         |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| What makes this typeface special? | A large specimen using words that reveal its distinctive letterforms.                                       |
+| Will it work for my text?         | An editable preview with size, weight, and language controls beside it. Changing weight preserves the text. |
+| Which license do I need?          | Aligned usage rights, limits, and prices. Put the purchase action next to the choice.                       |
 
 Keep the brand consistent. Let the composition change with the question.
 
@@ -32,13 +32,13 @@ Keep the brand consistent. Let the composition change with the question.
 
 ## 3. Fix the cause before adding decoration
 
-| Symptom | First edit to try |
-| --- | --- |
-| A welcome banner and four totals push the work below the fold | Start with the work. Keep a metric if it changes a decision; give it context and units. |
-| Identical cards repeat labels the reader must compare | Use shared headings and aligned rows. Keep cards when each item is browsed or selected as a whole. |
-| Everything is a pill, panel, or primary button | Reserve strong contrast for the current decision. Use plain text for metadata and quieter controls for secondary actions. |
-| A page feels empty | Check content width, scale, alignment, and grouping. Don't manufacture a feature grid to fill the viewport. |
-| A page feels generic | Replace interchangeable copy or artwork with a real product detail, sample, or demonstration. Changing the accent color alone won't fix it. |
+| Symptom                                                       | First edit to try                                                                                                                           |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| A welcome banner and four totals push the work below the fold | Start with the work. Keep a metric if it changes a decision; give it context and units.                                                     |
+| Identical cards repeat labels the reader must compare         | Use shared headings and aligned rows. Keep cards when each item is browsed or selected as a whole.                                          |
+| Everything is a pill, panel, or primary button                | Reserve strong contrast for the current decision. Use plain text for metadata and quieter controls for secondary actions.                   |
+| A page feels empty                                            | Check content width, scale, alignment, and grouping. Don't manufacture a feature grid to fill the viewport.                                 |
+| A page feels generic                                          | Replace interchangeable copy or artwork with a real product detail, sample, or demonstration. Changing the accent color alone won't fix it. |
 
 Gradients, glass, oversized type, shadows, rounded corners, and motion are choices, not a starter kit. Use them when they support the intended character or explain behavior. A stark monochrome grid can be just as generic.
 

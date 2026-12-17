@@ -1,29 +1,62 @@
-# Welcome to your Lovable project
+# Sentinel
 
-This project was built with [Lovable](https://lovable.dev).
+A free, friendly phishing investigator. Paste a suspicious email or link and Sentinel explains the red flags in plain English, then tells you what to do next.
 
-## Build with Lovable
+- Live site: https://sentinel-phishing.vercel.app/
+- Repository: https://github.com/junaidaliruk/sentinel-lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## What it does
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- Investigates emails and links, with a clear verdict, evidence, and practical next steps.
+- Uses SubQ Savant (`subq-savant-1.4`) with structured JSON output for the analysis.
+- Never opens submitted links and never visits untrusted content.
+- Requires no account and stores no submissions.
+- Handles loading, empty, failure, and long-input states, with keyboard access and reduced-motion support.
 
-## Development
+AI assessments are guidance, not a guarantee of safety.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Stack
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+TanStack Start and TanStack Router, React 19, TypeScript, Tailwind CSS 4, Vite, Vitest, and the SubQ Chat Completions API.
+
+## Run locally
+
+```bash
+bun install
+bun run dev
 ```
 
-## Built with
+Open the local URL printed by Vite.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Environment
+
+Live analysis needs a SubQ API key on the server:
+
+```bash
+SUBQ_API_KEY=your_key_here
+```
+
+Keep it out of source control. The deployed site stores it as a Vercel environment variable.
+
+## Scripts
+
+```bash
+bun run dev       # development server
+bun run build     # production build
+bun run preview   # preview the build
+bun run lint      # eslint
+bun run test      # vitest (6 tests)
+bun run format    # prettier
+```
+
+## Tests
+
+The suite covers input validation boundaries, report schema constraints, and route matching:
+
+```bash
+bun run test
+```
+
+## Deploy
+
+The project is deployed on Vercel from `main`. Add `SUBQ_API_KEY` in the Vercel project's environment variables, then redeploy.

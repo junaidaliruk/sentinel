@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,12 +28,15 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
 
 ## Sentinel architecture
+
 - Keep shared site branding and navigation in src/components, with page content in TanStack file routes, to maintain one consistent shell.
 - Run phishing analysis through a validated server function and the Lovable AI Gateway SDK; never fetch submitted URLs, to avoid executing or visiting untrusted content.
 - Keep submissions and reports ephemeral, not in browser storage; persist future user-owned history only through Lovable Cloud.
 
 ## UI design
+
 - For any screen, component, interaction or copy change, follow docs/ui-design.md (the owner's design guide), because it sets how layouts, states, accessibility and review are decided.

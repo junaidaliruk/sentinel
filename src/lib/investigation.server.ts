@@ -9,12 +9,7 @@ const schema = {
   properties: {
     verdict: {
       type: "string",
-      enum: [
-        "phishing",
-        "suspicious",
-        "no_obvious_signs",
-        "insufficient_evidence",
-      ],
+      enum: ["phishing", "suspicious", "no_obvious_signs", "insufficient_evidence"],
     },
     summary: { type: "string" },
     evidence: {
@@ -36,10 +31,7 @@ const schema = {
   additionalProperties: false,
 };
 
-export async function analyzeSubmission(data: {
-  kind: "email" | "link";
-  content: string;
-}) {
+export async function analyzeSubmission(data: { kind: "email" | "link"; content: string }) {
   const apiKey = process.env.SUBQ_API_KEY;
 
   if (!apiKey) {
